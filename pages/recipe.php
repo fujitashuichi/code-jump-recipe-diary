@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Recipe Diary</title>
     <link rel="stylesheet" href="../css/recipe.css">
+    <link rel="stylesheet" href="../css/footer.css">
     <link rel="shortcut icon" href="../img/favicon/favicon.ico">
 </head>
 <body>
@@ -53,5 +54,6 @@
             <a href="#">レシピ一覧を見る</a>
         </div>
     </main>
+    <?php include "../common/php/footer.php" ?>
 </body>
 </html>
