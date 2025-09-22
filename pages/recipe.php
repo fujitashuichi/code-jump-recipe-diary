@@ -5,7 +5,6 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Recipe Diary</title>
     <link rel="stylesheet" href="../css/recipe.css">
-    <link rel="stylesheet" href="../css/footer.css">
     <link rel="shortcut icon" href="../img/favicon/favicon.ico">
 </head>
 <body>
@@ -50,10 +49,8 @@
                 </ol>
             </div>
         </div>
-        <div class="btn">
-            <a href="#">レシピ一覧を見る</a>
-        </div>
+        <?php include "../common/go-recipe-list-btn.php" ?>
     </main>
-    <?php include "../common/php/footer.php" ?>
+    <?php include "../common/footer.php" ?>
 </body>
 </html>
