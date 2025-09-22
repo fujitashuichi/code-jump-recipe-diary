@@ -23,12 +23,11 @@
 .
 ├── README.md
 ├── common
-│   ├── css
-│   │   └── footer.css
-│   └── php
-│       └── footer.php
+│   ├── footer.php
+│   └── go-recipe-list-btn.php
 ├── css
 │   ├── index.css
+│   ├── recipe-list.css
 │   └── recipe.css
 ├── img
 │   ├── favicon
